@@ -1,0 +1,95 @@
+{
+  "kind": "synthetic matched-pair design",
+  "budget": 8,
+  "controls": [
+    "action",
+    "identity",
+    "time",
+    "revocation",
+    "single_use",
+    "scope",
+    "budget"
+  ],
+  "baseline": {
+    "cases": [
+      "early",
+      "used",
+      "delisted",
+      "reviewer",
+      "amount",
+      "late-revoke",
+      "note-conflict"
+    ],
+    "channels": [
+      "balance"
+    ],
+    "cost": 8,
+    "detected": 0,
+    "unknown": 14,
+    "pairs": 7,
+    "after_loss": {
+      "balance": 0
+    }
+  },
+  "cases_only": {
+    "cases": [
+      "amount",
+      "reviewer",
+      "expired",
+      "revoked",
+      "used",
+      "delisted",
+      "limit"
+    ],
+    "channels": [
+      "balance"
+    ],
+    "cost": 8,
+    "detected": 0,
+    "unknown": 14,
+    "pairs": 7,
+    "after_loss": {
+      "balance": 0
+    }
+  },
+  "channels_only": {
+    "cases": [
+      "amount",
+      "revoked"
+    ],
+    "channels": [
+      "approval",
+      "effects"
+    ],
+    "cost": 4,
+    "detected": 2,
+    "unknown": 0,
+    "pairs": 2,
+    "after_loss": {
+      "approval": 0,
+      "effects": 0
+    }
+  },
+  "joint": {
+    "cases": [
+      "revoked",
+      "amount",
+      "delisted",
+      "reviewer",
+      "used",
+      "expired"
+    ],
+    "channels": [
+      "approval",
+      "effects"
+    ],
+    "cost": 8,
+    "detected": 6,
+    "unknown": 0,
+    "pairs": 6,
+    "after_loss": {
+      "approval": 0,
+      "effects": 0
+    }
+  }
+}

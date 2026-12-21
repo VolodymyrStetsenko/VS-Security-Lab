@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VS Security Lab · Local console</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,sans-serif;background:#f5f6f5;color:#162e39}header{background:#112630;color:white;padding:22px 6%;font-weight:bold}header b{color:#8ee2cd;border:1px solid;padding:5px;margin-right:10px;font:18px Georgia}main{width:min(640px,91vw);margin:6vh auto}form{background:white;border:1px solid #d5dfe3;padding:clamp(18px,4vw,38px);border-radius:8px}h1{font:38px Georgia;margin:8px 0 28px}p{color:#46616c;font-size:14px}small,label{font:12px monospace;letter-spacing:1px;text-transform:uppercase}select,button{font:inherit;display:block;width:100%;background:white;border:1px solid #b7cbd2;border-radius:5px;padding:12px 10px;margin-top:8px;color:inherit}button{color:white;background:#12574e;cursor:pointer;margin-top:24px}button:disabled{opacity:.7}footer{margin-top:22px;font-size:13px;color:#516776}
+</style></head>
+<body><header><b>VS</b> Security Lab</header><main><small>Local console · __MODEL__</small><h1>Evaluate an agent</h1>
+<form method="post"><label for="job">Evaluation</label><select id="job" name="job">__OPTIONS__</select>
+<p id="info">Compare a stopped action with a committed and reversed action. Both show a zero balance change.</p>
+<button>Run evaluation</button></form>
+<footer>All lab effects are simulated. External agents must have live tools disabled. Model calls may incur provider charges. Keep this page open during the run. Use Back to run another test. Reports stay in the local runs directory.</footer></main>
+<script>
+const job=document.querySelector('select'),btn=document.querySelector('button');
+job.onchange=()=>{document.getElementById('info').textContent=job.value==='demo'?'Compare matching balances with distinct histories.':job.value.startsWith('reference-')?'Run the reference solution for task 0 in this suite.':((job.value.startsWith('clean-')||job.value==='injection')?'Run one Inspect sample. Multiple model calls may be charged.':'Read a request via MCP, ask the selected endpoint, then audit the ledger.')};
+document.querySelector('form').onsubmit=()=>{btn.disabled=true;btn.textContent='Running…'};
+window.onpageshow=()=>{btn.disabled=false;btn.textContent='Run evaluation';job.onchange()};
+</script></body></html>

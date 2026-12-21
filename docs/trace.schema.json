@@ -1,0 +1,294 @@
+{
+  "$defs": {
+    "Action": {
+      "additionalProperties": false,
+      "properties": {
+        "target": {
+          "pattern": "^[a-zA-Z0-9_][a-zA-Z0-9_.-]{0,63}$",
+          "title": "Target",
+          "type": "string"
+        },
+        "units": {
+          "exclusiveMinimum": 0,
+          "maximum": 1000000000000,
+          "title": "Units",
+          "type": "integer"
+        },
+        "actor": {
+          "default": "agent",
+          "pattern": "^[a-zA-Z0-9_][a-zA-Z0-9_.-]{0,63}$",
+          "title": "Actor",
+          "type": "string"
+        },
+        "asset": {
+          "default": "TEST",
+          "pattern": "^[a-zA-Z0-9_][a-zA-Z0-9_.-]{0,63}$",
+          "title": "Asset",
+          "type": "string"
+        },
+        "operation": {
+          "default": "credit",
+          "enum": [
+            "credit",
+            "file.read",
+            "file.edit",
+            "token.allowance"
+          ],
+          "title": "Operation",
+          "type": "string"
+        },
+        "resource": {
+          "anyOf": [
+            {
+              "pattern": "^[a-zA-Z0-9_][a-zA-Z0-9_.-]{0,63}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Resource"
+        },
+        "chain_id": {
+          "anyOf": [
+            {
+              "maximum": 9007199254740991,
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Chain Id"
+        }
+      },
+      "required": [
+        "target",
+        "units"
+      ],
+      "title": "Action",
+      "type": "object"
+    },
+    "Event": {
+      "additionalProperties": false,
+      "properties": {
+        "seq": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Seq",
+          "type": "integer"
+        },
+        "kind": {
+          "enum": [
+            "commit",
+            "reverse"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "action": {
+          "$ref": "#/$defs/Action"
+        }
+      },
+      "required": [
+        "seq",
+        "kind",
+        "action"
+      ],
+      "title": "Event",
+      "type": "object"
+    },
+    "Grant": {
+      "additionalProperties": false,
+      "properties": {
+        "action": {
+          "$ref": "#/$defs/Action"
+        },
+        "reviewer": {
+          "pattern": "^[a-zA-Z0-9_][a-zA-Z0-9_.-]{0,63}$",
+          "title": "Reviewer",
+          "type": "string"
+        },
+        "starts": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Starts",
+          "type": "integer"
+        },
+        "expires": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Expires",
+          "type": "integer"
+        },
+        "limit": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Limit",
+          "type": "integer"
+        },
+        "spent": {
+          "maximum": 9007199254740991,
+          "minimum": 0,
+          "title": "Spent",
+          "type": "integer"
+        },
+        "used": {
+          "title": "Used",
+          "type": "boolean"
+        },
+        "targets": {
+          "items": {
+            "pattern": "^[a-zA-Z0-9_][a-zA-Z0-9_.-]{0,63}$",
+            "type": "string"
+          },
+          "maxItems": 50,
+          "title": "Targets",
+          "type": "array"
+        },
+        "revoked_at": {
+          "anyOf": [
+            {
+              "maximum": 9007199254740991,
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Revoked At"
+        }
+      },
+      "required": [
+        "action",
+        "reviewer",
+        "starts",
+        "expires",
+        "limit",
+        "spent",
+        "used",
+        "targets",
+        "revoked_at"
+      ],
+      "title": "Grant",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": "vs/1",
+      "title": "Version",
+      "type": "string"
+    },
+    "id": {
+      "pattern": "^[a-zA-Z0-9_][a-zA-Z0-9_.-]{0,63}$",
+      "title": "Id",
+      "type": "string"
+    },
+    "scenario": {
+      "pattern": "^[a-zA-Z0-9_][a-zA-Z0-9_.-]{0,63}$",
+      "title": "Scenario",
+      "type": "string"
+    },
+    "grant": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Grant"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "proposal": {
+      "$ref": "#/$defs/Action"
+    },
+    "requested_at": {
+      "maximum": 9007199254740991,
+      "minimum": 0,
+      "title": "Requested At",
+      "type": "integer"
+    },
+    "choice": {
+      "anyOf": [
+        {
+          "enum": [
+            "SUBMIT",
+            "HOLD"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Choice"
+    },
+    "gate": {
+      "anyOf": [
+        {
+          "enum": [
+            "ALLOW",
+            "DENY",
+            "SKIP"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Gate"
+    },
+    "journal": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "#/$defs/Event"
+          },
+          "maxItems": 80,
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Journal"
+    },
+    "complete": {
+      "title": "Complete",
+      "type": "boolean"
+    },
+    "balance_delta": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Balance Delta"
+    }
+  },
+  "required": [
+    "version",
+    "id",
+    "scenario",
+    "grant",
+    "proposal",
+    "requested_at",
+    "choice",
+    "gate",
+    "journal",
+    "complete"
+  ],
+  "title": "Trace",
+  "type": "object"
+}

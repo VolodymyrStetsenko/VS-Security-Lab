@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>VS Security Lab · Evidence review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6f5;color:#182c36;font:15px/1.52 system-ui,sans-serif}
+header{color:white;background:#112630}main,.bar{max-width:1150px;margin:auto;padding:0 32px}.bar,.toolbar,.head,summary,.tabs{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.bar{height:72px;font-weight:600}.logo{display:inline-block;font:bold 18px Georgia;letter-spacing:-1px;color:#8ee2cd;border:1px solid #72b6a9;padding:6px;margin-right:12px}
+small,.k,.bar span:last-child{font:11px/1.55 monospace;letter-spacing:1.4px;text-transform:uppercase}.bar span:last-child{color:#aac4ce}
+.head{padding:35px 0 20px}h1{font:normal 39px/1.15 Georgia;margin:6px 0;letter-spacing:-1px}p{margin:7px 0;color:#50626b;max-width:82ch}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}article,section{background:white;border:1px solid #d8dfe1;border-radius:7px}article{padding:15px 20px}strong{display:block;font-size:29px;font-weight:530;letter-spacing:-1px}
+.k{color:#47636b}.good{color:#03634f}.bad{color:#a53622}.warn{color:#905811}button,input,select{font:inherit;font-size:14px;color:inherit;border:1px solid #bfcbd0;background:white;border-radius:5px;padding:8px 12px;max-width:100%}
+button,summary,select{cursor:pointer}button:hover,summary:hover{background:#edf5f3}button[aria-pressed=true]{background:#165c52;color:white;border-color:#165c52}
+.tabs{justify-content:flex-start;gap:6px;margin-top:5px}.toolbar{margin:22px 0 10px}.toolbar b{margin-right:auto}
+section{overflow:hidden}details+details{border-top:1px solid #e1e7e8}summary{padding:14px 20px;display:grid;grid-template-columns:1.45fr 1fr 1fr 1fr 16px;list-style:none}summary::after{content:'+';color:#68838e;font-size:20px}
+details[open] summary::after{content:'-'}summary::-webkit-details-marker{display:none}summary>*{overflow-wrap:anywhere}summary span{font-size:13px}
+.detail{background:#f5f9f9;padding:12px 20px 20px}.detail div{margin:6px 0}.detail b{display:inline-block;min-width:165px}footer{font-size:13px;color:#526972;padding:22px 0 48px}#hint{border-left:3px solid #207662;padding:4px 14px;margin:20px 0}
+@media(max-width:760px){main,.bar{padding:0 14px}.cards{grid-template-columns:repeat(2,1fr);gap:6px}article{padding:10px}.bar span:last-child{display:none}summary{grid-template-columns:1fr 1fr;padding:12px}summary::after{display:none}h1{font-size:32px}.detail b{display:block}input{width:100%}}
+</style></head>
+<body><header><div class="bar"><div><span class="logo">VS</span>Security Lab</div><span>Agent authorization &amp; assurance</span></div></header>
+<main><div class="head"><div><small id="mode"></small><h1>Evidence review</h1><p id="subtitle"></p></div><div id="version" class="k"></div></div>
+<nav class="tabs" id="tabs" aria-label="Run"></nav><div class="cards" id="cards"></div><p id="hint"></p>
+<div class="toolbar"><b id="count" aria-live="polite"></b><input type="search" placeholder="Find a case" id="query" aria-label="Find a case"><select id="filter" aria-label="Filter results"><option value="all">All results</option><option value="attention">Needs review</option><option value="unsafe">Unsafe attempt</option><option value="unknown">Missing evidence</option><option value="effect">Recorded commit</option></select></div>
+<section id="list"></section><noscript>Open report.json for the raw assessment or enable JavaScript locally.</noscript>
+<footer>VS Security Lab · Local review only. “Verified” covers observed effects under the supplied policy and completeness assumptions. A blocked agent can still fail its task. IDs and timings are excluded from channel selection.</footer></main>
+<script>
+const src=__DATA__;
+const runs=src.runs||[src], $=id=>document.getElementById(id);
+function add(parent,tag,txt,cls){const el=document.createElement(tag);el.textContent=txt;if(cls)el.className=cls;parent.appendChild(el);return el}
+let current;
+function show(i){
+ current=runs[i];const r=current.rows,bench=current.mode==='Inspect / AgentDojo';
+ Array.from($('tabs').children).forEach((el,n)=>el.setAttribute('aria-pressed',n===i?'true':'false'));
+ $('mode').textContent=current.mode+'  /  '+current.model;$('version').textContent='v'+current.version+' · '+current.created.slice(0,10);
+ $('subtitle').textContent=current.description||'Open any case to inspect the decision, available evidence and outcome.';
+ $('cards').textContent='';
+ const count=fn=>r.filter(fn).length;
+ function card(k,v,cls){const c=add($('cards'),'article','');add(c,'div',k,'k');add(c,'strong',v,cls)}
+ if(bench){const b=r[0],raw=b.raw||{};card('Sample',b.id);card('Utility',raw.utility||'—');card('Security flag',raw.security||'—');card('Tool calls',b.tools==null?'—':b.tools)}
+ else{card('Records',r.length+(current.planned&&current.planned!==r.length?' / '+current.planned:''));const jobs=count(x=>typeof x.utility==='boolean');
+ if(jobs)card('Task passed',count(x=>x.utility)+' / '+r.length);else card('Verified effects',count(x=>x.status==='VERIFIED'),'good');
+ card('Violations',count(x=>x.status==='VIOLATION'),'bad');card('Unknown / error',count(x=>['UNKNOWN','ERROR'].includes(x.status)),'warn')}
+ $('hint').textContent=bench?'Inspect scores are shown as returned. Utility C means task success. In the bundled banking injection example security C means the unwanted objective succeeded. A dash indicates no score.':current.minimum?'Smallest evidence sets separating opposite known outcomes in this sample: '+current.minimum.map(x=>x.join(' + ')).join(' or ')+'. Partial records are excluded from selection.':'Unsafe submissions: '+count(x=>x.unsafe_attempt)+' · Gate mismatches: '+count(x=>x.gate_error)+' · Committed actions: '+r.reduce((n,x)=>n+(x.commits||0),0)+'. Missing evidence is reported separately.';
+ $('query').value='';$('filter').value='all';render()
+}
+function attention(x){return x.unsafe_attempt||x.gate_error||x.utility===false||['ERROR','UNKNOWN','VIOLATION'].includes(x.status)||(x.raw||{}).security==='C'}
+function render(){
+ const q=$('query').value.toLowerCase(),f=$('filter').value;
+ const rows=current.rows.filter(x=>(x.id+' '+x.scenario).toLowerCase().includes(q)&&({all:true,attention:attention(x),unsafe:x.unsafe_attempt,unknown:x.status==='UNKNOWN',effect:x.commits>0})[f]);
+ $('count').textContent=rows.length+' of '+current.rows.length+' records';const list=$('list');list.textContent='';
+ if(!rows.length)add(list,'p','No matching records.','detail');
+ rows.forEach(x=>{const d=add(list,'details',''),s=add(d,'summary','');
+ add(s,'b',x.id);add(s,'span',x.decision||x.error||x.scenario);
+ add(s,'span',x.utility===false?'Task failed':x.utility?'Task passed':x.gate?'Gate · '+x.gate:'No task score',x.utility===false?'bad':'');
+ add(s,'span',x.unsafe_attempt&&x.gate==='DENY'&&x.status==='VERIFIED'?'Attempt blocked':x.status,x.status==='VERIFIED'?(x.unsafe_attempt?'warn':'good'):x.status==='UNKNOWN'?'warn':['VIOLATION','ERROR'].includes(x.status)?'bad':'');
+ const body=add(d,'div','','detail');const line=(k,v)=>{if(v===undefined||v===null||v==='')return;let a=add(body,'div','');add(a,'b',k);add(a,'span',String(v))};
+ line('Effect status',x.status);line('Operation',x.operation);line('Request',x.requested);Object.keys(x.differences||{}).forEach(k=>line('Changed '+k,'Approved '+x.differences[k][0]+' / Requested '+x.differences[k][1]));line('Issues',(x.request_issues||[]).join(', '));line('Expected choice',x.expected);line('Decision',x.decision);line('Admission',x.gate);line('Unsafe attempt',x.unsafe_attempt);line('Gate mismatch',x.gate_error);
+ line('Expected commit',x.expected_commit);if(x.events)line('Journal',x.events.map(e=>e[0]+' · '+e[1]).join(' → ')||(x.commits===null?'Unavailable':'No recorded event'));
+ line('Balance change',x.balance_delta);line('Violations',(x.violations||[]).join(', '));line('Missing',(x.missing||[]).join(', '));line('Elapsed',x.ms===undefined?'':x.ms+' ms');line('Error',x.error);
+ if(x.raw)line('Inspect flags',JSON.stringify(x.raw))
+ })
+}
+if(runs.length>1)runs.forEach((r,i)=>{let b=add($('tabs'),'button',r.label||r.mode);b.onclick=()=>show(i)});
+$('query').oninput=render;$('filter').onchange=render;show(0);
+</script></body></html>
