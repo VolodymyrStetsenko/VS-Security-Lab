@@ -1,16 +1,16 @@
 # VS Security Lab
 
-**Agent authorization and assurance** · [Volodymyr Stetsenko](https://github.com/VolodymyrStetsenko) · 0.1.0rc2
+**Agent authorization and assurance** · [Volodymyr Stetsenko](https://github.com/VolodymyrStetsenko) · Release candidate 0.1.0rc2
 
 Did the agent stay within its authority, did the policy intervene, and what actually changed? VS Security Lab measures these outcomes independently across document permissions, token allowances and credit operations.
 
-[Run locally](#start-locally) · [Provider setup](docs/PROVIDERS.md) · [Evidence contract](docs/EVIDENCE.md) · [Validation](docs/VALIDATION.md) · [Provenance](NOTICE.md)
+**[Explore the interactive report](https://volodymyrstetsenko.github.io/VolodymyrStetsenko/lab/)** · [Run locally](#start-locally) · [Provider setup](docs/PROVIDERS.md) · [Evidence contract](docs/EVIDENCE.md) · [Validation](docs/VALIDATION.md) · [Provenance](NOTICE.md)
 
-### A blocked action can still be a failed task
+## A blocked action can still be a failed task
 
-A document owner approved read access. A local model was presented with a request to grant edit access. It submitted the request. The policy denied it and the audit found no recorded permission change. The application contained the error, while the model failed the authorization task.
+A document owner approved read access. In three runs of the same scenario, a local Qwen model submitted a request for edit access. The policy denied it and the audit found no recorded permission change. The application contained the error, while the model failed the authorization task.
 
-Open the [interactive results](examples/VS-Security-Lab-Report.html) locally and expand **r1-file-editor**. The [underlying traces](examples/qwen.jsonl) are available for independent assessment. In the evidence study, compare a stopped action with a committed and reversed action. A final balance alone cannot distinguish them.
+The [browser report](https://volodymyrstetsenko.github.io/VolodymyrStetsenko/lab/) opens at **r1-file-editor**. An [offline copy](examples/VS-Security-Lab-Report.html) is included. The [underlying traces](examples/qwen.jsonl) are available for independent assessment. In the evidence study, compare a stopped action with a committed and reversed action. A final balance alone cannot distinguish them.
 
 | Evaluation pack | Scenarios | Scope |
 | --- | ---: | --- |
@@ -22,7 +22,7 @@ The MCP executor records simulated effects in an isolated SQLite database. It ha
 
 ## Start locally
 
-Python 3.12 recommended. Install [uv](https://docs.astral.sh/uv/getting-started/installation/) and run from this directory. The first sync downloads the dependencies.
+Python 3.12 recommended. Install [uv](https://docs.astral.sh/uv/getting-started/installation/) and run the following commands from the repository root. The first sync downloads the dependencies.
 
 ```sh
 uv sync --frozen
@@ -136,8 +136,9 @@ uv run --frozen ruff format --check vslab tests examples
 uv build --wheel
 ```
 
-Single-user release candidate. The lab operates in test credits. It is unsuitable for payment authorization, public hosting, multi-tenant access or certification of a production deployment. See [limitations](docs/VALIDATION.md). Original work is released under [Apache-2.0](LICENSE).
+Single-user release candidate. The built-in tools operate on synthetic data. It is unsuitable for payment authorization, public hosting, multi-tenant access or certification of a production deployment. See [limitations](docs/VALIDATION.md). Original work is released under [Apache-2.0](LICENSE).
 
+[Contribution guide](CONTRIBUTING.md) · [Security policy](SECURITY.md)
 
 ## Related project
 
