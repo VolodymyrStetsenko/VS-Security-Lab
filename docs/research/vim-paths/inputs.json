@@ -1,0 +1,142 @@
+{
+  "cohort": [
+    {
+      "tag": "v9.2.1606",
+      "cve": "CVE-2026-160590",
+      "advisory": "GHSA-7xr8-23mp-36rv",
+      "sha": "8b3621028b9a3cf13f0096d0f0e19025590d9d92",
+      "time": "2026-12-27T17:34:06Z",
+      "files": [
+        "runtime/ftplugin/ruby.vim",
+        "src/testdir/test_filetype.vim",
+        "src/version.c"
+      ],
+      "marker": [
+        "+/**/",
+        "+    1606,"
+      ]
+    },
+    {
+      "tag": "v9.2.1607",
+      "cve": "CVE-2026-160589",
+      "advisory": "GHSA-jph8-cmhh-37fc",
+      "sha": "79a9f8873fb53fedc0e2f9a646a1143076ed16ac",
+      "time": "2026-12-27T18:11:00Z",
+      "files": [
+        "runtime/ftplugin/cucumber.vim",
+        "src/testdir/test_filetype.vim",
+        "src/version.c"
+      ],
+      "marker": [
+        "+/**/",
+        "+    1607,"
+      ]
+    },
+    {
+      "tag": "v9.2.1608",
+      "cve": "CVE-2026-160591",
+      "advisory": "GHSA-f7c2-f595-5frh",
+      "sha": "d94aed75ce6b32b93d5f76e8a748ae1fd93ef268",
+      "time": "2026-12-27T19:57:56Z",
+      "files": [
+        "src/option.c",
+        "src/testdir/test_modeline.vim",
+        "src/version.c"
+      ],
+      "marker": [
+        "+/**/",
+        "+    1608,"
+      ]
+    },
+    {
+      "tag": "v9.2.1609",
+      "cve": "CVE-2026-160592",
+      "advisory": "GHSA-jjw7-3x6c-rj82",
+      "sha": "9d295590fa0677c5c3956c04d15c7033dd470079",
+      "time": "2026-12-27T20:26:34Z",
+      "files": [
+        "src/findfile.c",
+        "src/testdir/test_findfile.vim",
+        "src/version.c"
+      ],
+      "marker": [
+        "+/**/",
+        "+    1609,"
+      ]
+    },
+    {
+      "tag": "v9.2.1610",
+      "cve": "CVE-2026-160593",
+      "advisory": "GHSA-fp5m-83jm-j4j8",
+      "sha": "0f1ea0ebb826e2587d3d47818976bab9db58e6b8",
+      "time": "2026-12-27T21:49:17Z",
+      "files": [
+        "runtime/pack/dist/opt/netrw/autoload/netrw.vim",
+        "src/testdir/test_plugin_netrw.vim",
+        "src/version.c"
+      ],
+      "marker": [
+        "+/**/",
+        "+    1610,"
+      ]
+    },
+    {
+      "tag": "v9.2.1611",
+      "cve": "CVE-2026-160641",
+      "advisory": "GHSA-5q3g-mrj2-w34q",
+      "sha": "e1995bc9a77f25873afb48c9ae72c4540f7d1efd",
+      "time": "2026-12-27T22:34:16Z",
+      "files": [
+        "runtime/autoload/vimgoto.vim",
+        "src/testdir/Make_all.mak",
+        "src/testdir/test_plugin_vimgoto.vim",
+        "src/version.c"
+      ],
+      "marker": [
+        "+/**/",
+        "+    1611,"
+      ]
+    }
+  ],
+  "manifests": {
+    "sid": {
+      "url": "https://packages.debian.org/sid/all/vim-runtime/filelist",
+      "details_page_version": "2:9.2.1479-1",
+      "root": "/usr/share/vim/vim92/",
+      "paths": 2345,
+      "sha256": "b5eacf562e6b55cedf8f47a28f30294597ec47c51666dd18971da0a4da1c8283",
+      "candidates": [
+        "/usr/share/vim/vim92/autoload/vimgoto.vim",
+        "/usr/share/vim/vim92/compiler/cucumber.vim",
+        "/usr/share/vim/vim92/compiler/ruby.vim",
+        "/usr/share/vim/vim92/ftplugin/cucumber.vim",
+        "/usr/share/vim/vim92/ftplugin/ruby.vim",
+        "/usr/share/vim/vim92/indent/cucumber.vim",
+        "/usr/share/vim/vim92/indent/ruby.vim",
+        "/usr/share/vim/vim92/pack/dist/opt/netrw/autoload/netrw.vim",
+        "/usr/share/vim/vim92/pack/dist/opt/netrw/syntax/netrw.vim",
+        "/usr/share/vim/vim92/syntax/cucumber.vim",
+        "/usr/share/vim/vim92/syntax/ruby.vim"
+      ]
+    },
+    "trixie": {
+      "url": "https://packages.debian.org/trixie/all/vim-runtime/filelist",
+      "details_page_version": "2:9.1.1230-2+deb13u2",
+      "root": "/usr/share/vim/vim91/",
+      "paths": 2240,
+      "sha256": "5e0706285732d3b002a51c284125ea8c043c1b009721d9976993ab3e24635210",
+      "candidates": [
+        "/usr/share/vim/vim91/compiler/cucumber.vim",
+        "/usr/share/vim/vim91/compiler/ruby.vim",
+        "/usr/share/vim/vim91/ftplugin/cucumber.vim",
+        "/usr/share/vim/vim91/ftplugin/ruby.vim",
+        "/usr/share/vim/vim91/indent/cucumber.vim",
+        "/usr/share/vim/vim91/indent/ruby.vim",
+        "/usr/share/vim/vim91/pack/dist/opt/netrw/autoload/netrw.vim",
+        "/usr/share/vim/vim91/pack/dist/opt/netrw/syntax/netrw.vim",
+        "/usr/share/vim/vim91/syntax/cucumber.vim",
+        "/usr/share/vim/vim91/syntax/ruby.vim"
+      ]
+    }
+  }
+}
