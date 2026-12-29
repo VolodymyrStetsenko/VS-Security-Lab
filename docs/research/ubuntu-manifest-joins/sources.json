@@ -1,0 +1,307 @@
+{
+ "0": {
+  "sha256": "e5237465a7b9aaa0ee79ac8a4904a77306117768fcca7cd8a72172e6dcf28b38",
+  "url": "https://ubuntu.com/security/notices.json?limit=20"
+ },
+ "20": {
+  "sha256": "2701a647c7624725bd34c80277d85146f8f9d83d7aebbe435707a509fbe2ddff",
+  "url": "https://ubuntu.com/security/notices.json?limit=20&offset=20"
+ },
+ "40": {
+  "sha256": "49258310ea73ceb9e8ab1d597d0daf66bb162766a0f42241221f87b2b3bc8e80",
+  "url": "https://ubuntu.com/security/notices.json?limit=20&offset=40"
+ },
+ "USN-8171-2": {
+  "published": "2026-12-28T12:08:49.762276",
+  "sha256": "00f3cc9e5f288ea7d25660366b4f870150e6def6dc308ecb82fed718f5c9fa6f",
+  "url": "https://ubuntu.com/security/notices/USN-8171-2.json"
+ },
+ "USN-9064-3": {
+  "published": "2026-12-28T11:31:56.522273",
+  "sha256": "788762e0f675886e54a4efef7455f30be118ef9fecb2a125d9df284c362d3677",
+  "url": "https://ubuntu.com/security/notices/USN-9064-3.json"
+ },
+ "USN-9847-3": {
+  "published": "2026-12-23T15:10:34.424805",
+  "sha256": "34cdebb41eee4b675fc06f54f7af23471189eb63161ea5f5324637cbb6dcdd98",
+  "url": "https://ubuntu.com/security/notices/USN-9847-3.json"
+ },
+ "USN-9888-2": {
+  "published": "2026-12-22T11:09:11.710681",
+  "sha256": "de12938fb11015eb77e5c192ef648dcbbe35672b17ddb2ff6234314a7a9fc166",
+  "url": "https://ubuntu.com/security/notices/USN-9888-2.json"
+ },
+ "USN-9888-3": {
+  "published": "2026-12-24T02:19:47.505654",
+  "sha256": "0712560ef43ef36387bca38617ddd8884c112389fb51eedf70b912f3d7aaa1fd",
+  "url": "https://ubuntu.com/security/notices/USN-9888-3.json"
+ },
+ "USN-9888-4": {
+  "published": "2026-12-28T11:03:33.858684",
+  "sha256": "e90e36d815766085f358ae23e44aa3e366a437fa52672d65d7cd2b6b8cd95d8c",
+  "url": "https://ubuntu.com/security/notices/USN-9888-4.json"
+ },
+ "USN-9889-1": {
+  "published": "2026-12-22T09:48:05.595767",
+  "sha256": "7980bc94aa6e82158e93d785ebcf22235bcfe0d72bcbe72d2ba3a1ff85ec8018",
+  "url": "https://ubuntu.com/security/notices/USN-9889-1.json"
+ },
+ "USN-9890-1": {
+  "published": "2026-12-22T13:47:29.666296",
+  "sha256": "8775bf79ec0b19bc20e2765d6f1ad7b58b2f94cc680030e5963f45d74ca4de23",
+  "url": "https://ubuntu.com/security/notices/USN-9890-1.json"
+ },
+ "USN-9891-1": {
+  "published": "2026-12-23T15:59:38.454734",
+  "sha256": "5dd5edf6e105491bf26859e50a336ed2ed39d0626adabf3d903e9ab7544ab4e3",
+  "url": "https://ubuntu.com/security/notices/USN-9891-1.json"
+ },
+ "USN-9892-1": {
+  "published": "2026-12-22T14:44:19.244714",
+  "sha256": "2396b5fce0f58b2249426c31716ff26c16ee051a733f59dc79149e3e9be5b608",
+  "url": "https://ubuntu.com/security/notices/USN-9892-1.json"
+ },
+ "USN-9893-1": {
+  "published": "2026-12-23T15:54:16.193534",
+  "sha256": "86330e4f46652fc00b2dbe5fa9da8a53878de4bb1d02642f699ecee180333dde",
+  "url": "https://ubuntu.com/security/notices/USN-9893-1.json"
+ },
+ "USN-9894-1": {
+  "published": "2026-12-23T15:55:47.092160",
+  "sha256": "dcbf65a3b46f79bfaa42cd738ef31fd18b4aa88a0f07459ba7d22cde71e49fc0",
+  "url": "https://ubuntu.com/security/notices/USN-9894-1.json"
+ },
+ "USN-9895-1": {
+  "published": "2026-12-23T15:52:31.476876",
+  "sha256": "be7885893ce7fa7d2f8f801e46d14e165fd548828239026664fa88652d028aa2",
+  "url": "https://ubuntu.com/security/notices/USN-9895-1.json"
+ },
+ "USN-9896-1": {
+  "published": "2026-12-23T15:52:14.420393",
+  "sha256": "f359288ead5c48f2a2c8254634f10eb0d66b7c3d379cba7d8cbeca44ec9cac9c",
+  "url": "https://ubuntu.com/security/notices/USN-9896-1.json"
+ },
+ "USN-9897-1": {
+  "published": "2026-12-23T15:53:18.416026",
+  "sha256": "e0301d0ef9896c1c4ed7d45ca6da5b82c80d136c891db53edb6edf00de0a31bb",
+  "url": "https://ubuntu.com/security/notices/USN-9897-1.json"
+ },
+ "USN-9898-1": {
+  "published": "2026-12-23T15:53:43.239676",
+  "sha256": "af1d7d4acbfc1dc51cbe84610dc327d46f64a6e0541d98144b4f265ac8ed96bb",
+  "url": "https://ubuntu.com/security/notices/USN-9898-1.json"
+ },
+ "USN-9899-1": {
+  "published": "2026-12-23T15:53:30.451533",
+  "sha256": "6cea35a2c65ca25b15e97c8b4aa5a89e9e16009e5b62061e261cbca5b34fea40",
+  "url": "https://ubuntu.com/security/notices/USN-9899-1.json"
+ },
+ "USN-9900-1": {
+  "published": "2026-12-23T15:59:14.873396",
+  "sha256": "bcf631d49730f1479e6733b27ff28e3101c59bb972cf8254582b6cabb7e53088",
+  "url": "https://ubuntu.com/security/notices/USN-9900-1.json"
+ },
+ "USN-9901-1": {
+  "published": "2026-12-23T15:56:18.580865",
+  "sha256": "b5f02904573aaa00e78bd6793bc6b4b32227a113242710e48d03c7b8199658fc",
+  "url": "https://ubuntu.com/security/notices/USN-9901-1.json"
+ },
+ "USN-9902-1": {
+  "published": "2026-12-23T15:58:48.462464",
+  "sha256": "613bf0d87fd25d9bd48d3ca0b902a335785dfc650b18ec93f84321c507b4dd68",
+  "url": "https://ubuntu.com/security/notices/USN-9902-1.json"
+ },
+ "USN-9903-1": {
+  "published": "2026-12-23T15:57:30.247510",
+  "sha256": "09b34705ad86f25b7b787902513775193380d326dba7ee9bdaf240bc5744502c",
+  "url": "https://ubuntu.com/security/notices/USN-9903-1.json"
+ },
+ "USN-9904-1": {
+  "published": "2026-12-23T15:57:29.663360",
+  "sha256": "8f5e4ffc1e936796de0faeae360d53f02e0fa30d44c0fa8372ae7f3e5c108afd",
+  "url": "https://ubuntu.com/security/notices/USN-9904-1.json"
+ },
+ "USN-9905-1": {
+  "published": "2026-12-23T19:55:16.509356",
+  "sha256": "f477f21b5bf4cbe22e1b93e4e47c36bf3bd7633d46c84cf916b67128033c6e14",
+  "url": "https://ubuntu.com/security/notices/USN-9905-1.json"
+ },
+ "USN-9906-1": {
+  "published": "2026-12-23T16:00:12.144135",
+  "sha256": "3b18f5df978c760a2344ea25287cbc9a20fd5fe0f1dad138dddad99b11cfaae4",
+  "url": "https://ubuntu.com/security/notices/USN-9906-1.json"
+ },
+ "USN-9907-1": {
+  "published": "2026-12-23T16:01:30.261471",
+  "sha256": "cafaf008ae546058abc0d5f3b2506a30717d63d71d5effbb205330dd773b78df",
+  "url": "https://ubuntu.com/security/notices/USN-9907-1.json"
+ },
+ "USN-9908-1": {
+  "published": "2026-12-23T16:00:50.485493",
+  "sha256": "b0ff6d79d25f010cc661ba8cd9c43622955ed155eca3c10ad0043a1302fb6fae",
+  "url": "https://ubuntu.com/security/notices/USN-9908-1.json"
+ },
+ "USN-9909-1": {
+  "published": "2026-12-23T16:03:22.805470",
+  "sha256": "48ba1ca259192753fa64513a7b7f671333fb438d9ace91fb81f67573a37596f2",
+  "url": "https://ubuntu.com/security/notices/USN-9909-1.json"
+ },
+ "USN-9910-1": {
+  "published": "2026-12-23T16:05:47.109323",
+  "sha256": "2a16c58810422d7a219c4436ec39d1ee69060d98af5824005f38be365a29320e",
+  "url": "https://ubuntu.com/security/notices/USN-9910-1.json"
+ },
+ "USN-9911-1": {
+  "published": "2026-12-23T16:08:06.973583",
+  "sha256": "8df86eb1f17af41281cada398e23a3a7e36131b066ecb60217e91abb4a5c701c",
+  "url": "https://ubuntu.com/security/notices/USN-9911-1.json"
+ },
+ "USN-9912-1": {
+  "published": "2026-12-23T16:11:09.053970",
+  "sha256": "2a8570dfd8c2566521c7d8d2ad3e43d3bfd538fbba71e502ba2d9c2988a50270",
+  "url": "https://ubuntu.com/security/notices/USN-9912-1.json"
+ },
+ "USN-9913-1": {
+  "published": "2026-12-23T16:08:37.382117",
+  "sha256": "d66500def8f08e0f74d46f7ebe259c31496912336463c2a586c875cbaeb9e048",
+  "url": "https://ubuntu.com/security/notices/USN-9913-1.json"
+ },
+ "USN-9914-1": {
+  "published": "2026-12-23T16:10:04.081897",
+  "sha256": "b1da8a8c159fef6ff250b88c34f015f77cbd1c1afb5bf106be27f4c0050e2efb",
+  "url": "https://ubuntu.com/security/notices/USN-9914-1.json"
+ },
+ "USN-9915-1": {
+  "published": "2026-12-23T16:10:37.966646",
+  "sha256": "fa10e820ad11a0cbca08f39b23a7f0d8da70361aba8e2afa62d5d369da191dcf",
+  "url": "https://ubuntu.com/security/notices/USN-9915-1.json"
+ },
+ "USN-9916-1": {
+  "published": "2026-12-23T19:57:09.736633",
+  "sha256": "9e16cb3de644448b5c4bac5793b14e878c6bfc557eaf5ad380d4dd2abebaa986",
+  "url": "https://ubuntu.com/security/notices/USN-9916-1.json"
+ },
+ "USN-9917-1": {
+  "published": "2026-12-23T18:06:17.950867",
+  "sha256": "e4c47c1f7d6ce85d8144ececedd4c82989d0d2eaa638acb832eaa41b973006dc",
+  "url": "https://ubuntu.com/security/notices/USN-9917-1.json"
+ },
+ "USN-9918-1": {
+  "published": "2026-12-23T18:06:29.771362",
+  "sha256": "fb72ae9805df28c69603d1c3d0929a2aaefab212488c6dfa035c166927d6f953",
+  "url": "https://ubuntu.com/security/notices/USN-9918-1.json"
+ },
+ "USN-9919-1": {
+  "published": "2026-12-23T18:07:07.906029",
+  "sha256": "91d08294bbd79daa46ee2f29d083392180a806477aad019295e08b562cf0de85",
+  "url": "https://ubuntu.com/security/notices/USN-9919-1.json"
+ },
+ "USN-9920-1": {
+  "published": "2026-12-23T18:07:49.556167",
+  "sha256": "d144bf29ee5d82e1bb9a4bc5eb0587e74ddc924943835ef066def6dac1b07ef1",
+  "url": "https://ubuntu.com/security/notices/USN-9920-1.json"
+ },
+ "USN-9921-1": {
+  "published": "2026-12-23T18:08:03.260210",
+  "sha256": "7e8ac6d8a270833e1f8cf4d8c63d9ae6fbb1dfd8367b154d03eb26dcb4c1201f",
+  "url": "https://ubuntu.com/security/notices/USN-9921-1.json"
+ },
+ "USN-9922-1": {
+  "published": "2026-12-23T18:09:56.919119",
+  "sha256": "853a647882956d0a820bede34353444457995dded3036ba8ae5e323973fd1433",
+  "url": "https://ubuntu.com/security/notices/USN-9922-1.json"
+ },
+ "USN-9923-1": {
+  "published": "2026-12-23T21:12:00.246494",
+  "sha256": "62fdf4c4f56fbe939599440a99c5ff931ea053b0ae8b3b1e3b40f36312fc5fe2",
+  "url": "https://ubuntu.com/security/notices/USN-9923-1.json"
+ },
+ "USN-9924-1": {
+  "published": "2026-12-24T12:54:59.880921",
+  "sha256": "31bd0632b06793970c885afc0f0a77779ddf46d5252937150315497d3ac135d8",
+  "url": "https://ubuntu.com/security/notices/USN-9924-1.json"
+ },
+ "USN-9925-1": {
+  "published": "2026-12-24T17:04:24.763894",
+  "sha256": "5342dd1479b7dab5554db412203fc6c02c60cf626380259dbd568b0855c41509",
+  "url": "https://ubuntu.com/security/notices/USN-9925-1.json"
+ },
+ "USN-9926-1": {
+  "published": "2026-12-25T10:15:48.749454",
+  "sha256": "ae8dbe9ce93b38c632f01f37799368a7cd0768848dbb0eba22d82d9aa78b8c2a",
+  "url": "https://ubuntu.com/security/notices/USN-9926-1.json"
+ },
+ "USN-9928-1": {
+  "published": "2026-12-28T10:30:27.418093",
+  "sha256": "6af2bc2cbd201c6508763425e36b3a0d9d9d4eee6aa7541ff820573805edee4f",
+  "url": "https://ubuntu.com/security/notices/USN-9928-1.json"
+ },
+ "USN-9929-1": {
+  "published": "2026-12-28T12:45:59.860171",
+  "sha256": "65c8861253813402b8fc4aa84fc7d6d83e3da7db2ae604765a74f63d1466cb7b",
+  "url": "https://ubuntu.com/security/notices/USN-9929-1.json"
+ },
+ "USN-9930-1": {
+  "published": "2026-12-29T03:03:45.915144",
+  "sha256": "72950b2b7e78e642bea63ba676de6a1815443811e91392e2c5f28f9ec948e55d",
+  "url": "https://ubuntu.com/security/notices/USN-9930-1.json"
+ },
+ "USN-9931-1": {
+  "published": "2026-12-29T05:16:56.320911",
+  "sha256": "edc9638c34d111f3a1f7bf3a1f45ce6ea44badd14c11d4b57b6f0d83cd056d1e",
+  "url": "https://ubuntu.com/security/notices/USN-9931-1.json"
+ },
+ "USN-9932-1": {
+  "published": "2026-12-29T07:45:39.756406",
+  "sha256": "995d85fa879ee0c36d4085bf5609fbab1ad701be2effd7a9fc03c7789fd3b55c",
+  "url": "https://ubuntu.com/security/notices/USN-9932-1.json"
+ },
+ "jammy_cloud": {
+  "sha256": "50f08dabad1e74e2b3e31c98d4fe339f26218ae4b03ca7b7659734508fe42cde",
+  "url": "https://cloud-images.ubuntu.com/releases/jammy/release-20261213/ubuntu-22.04-server-cloudimg-amd64.manifest"
+ },
+ "jammy_desktop": {
+  "sha256": "b0df520563aec46c6ae21f1504c1254e7872baab4ec9f8f306d92958ccd13689",
+  "url": "https://releases.ubuntu.com/jammy/ubuntu-22.04.5-desktop-amd64.manifest"
+ },
+ "jammy_live-server": {
+  "sha256": "5d3478f2e1c8d3d202689bdd1557d6c74db8d7dddf25eb17396756c8bc960053",
+  "url": "https://releases.ubuntu.com/jammy/ubuntu-22.04.5-live-server-amd64.manifest"
+ },
+ "noble_cloud": {
+  "sha256": "82a38544389d349ab92a53e25e731f7432eaf7d078a801102df825dca25f98d2",
+  "url": "https://cloud-images.ubuntu.com/releases/noble/release-20261213/ubuntu-24.04-server-cloudimg-amd64.manifest"
+ },
+ "noble_desktop": {
+  "sha256": "6c200933618b2e382e7732b69b247aa5f63ed6600d8ee730d57b02ec74e4f8ff",
+  "url": "https://releases.ubuntu.com/noble/ubuntu-24.04.5.1-desktop-amd64.manifest"
+ },
+ "noble_live-server": {
+  "sha256": "388a38114b18501e5b77e55e7c91fd2939bba704b6a2f4faee8fafaace9f0c63",
+  "url": "https://releases.ubuntu.com/noble/ubuntu-24.04.5-live-server-amd64.manifest"
+ },
+ "resolute_cloud": {
+  "sha256": "767f895cbf3fd2e476e5007b93910478af38e68cf08b11c62fef40b2c386d7bf",
+  "url": "https://cloud-images.ubuntu.com/releases/resolute/release-20261212/ubuntu-26.04-server-cloudimg-amd64.manifest"
+ },
+ "resolute_desktop": {
+  "sha256": "b887fd582f5cf1b78a1282c81223f2f9d8aec89a64c8898ef19afe4af6def10a",
+  "url": "https://releases.ubuntu.com/resolute/ubuntu-26.04.1-desktop-amd64.manifest"
+ },
+ "resolute_live-server": {
+  "sha256": "6efbe254d6c46b9aca5c3750f7e16b8bea41e8797dcdba75180c87af41fca770",
+  "url": "https://releases.ubuntu.com/resolute/ubuntu-26.04.1-live-server-amd64.manifest"
+ },
+ "stonking_cloud": {
+  "sha256": "5ba266367818bb59ce13980d48d9b892820942415b7d137493c48a0b3c00a230",
+  "url": "https://cloud-images.ubuntu.com/releases/stonking/release-20261203/ubuntu-26.10-server-cloudimg-amd64.manifest"
+ },
+ "stonking_desktop": {
+  "sha256": "2cf6baaae80cc85397e664cee4f7ab9cbf8e0a4b83639ab16044e3687182cc98",
+  "url": "https://releases.ubuntu.com/stonking/ubuntu-26.10-desktop-amd64.manifest"
+ },
+ "stonking_live-server": {
+  "sha256": "ffd483e4c06abf430deae6b4e7df20695df46b535805b9dbb26023f91b738ed8",
+  "url": "https://releases.ubuntu.com/stonking/ubuntu-26.10-live-server-amd64.manifest"
+ }
+}
